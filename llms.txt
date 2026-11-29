@@ -1,0 +1,19 @@
+# legal-matter-sms-cutover-sms-batch-legaltech-typescript-m
+
+> Typed Node service that queues legal matter notices, sends SMS batches, and exposes per-message delivery events.
+
+## What this repository proves
+
+User outcome: A reusable legal-notice planner with explicit intake, signed-document, and deadline decisions.
+Use case: legal-matter-sms
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.sms.batch.send`
+
+Infrai capabilities used: queue.publish_batch, sms.batch.send, sms.events
+Runnable entry points: see README.md
+Verification sources: `test/campaign_planner.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
